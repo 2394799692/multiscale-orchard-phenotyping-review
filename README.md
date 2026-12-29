@@ -3,7 +3,7 @@
 This repository accompanies the review manuscript:
 
 > **Multiscale phenotyping for precision orchard management: A review of trait measurement, model validation, and field outcomes**  
-> Wenjie Li, Wenhuan Liu, Huibin Li, Qian Chen, Jiali Li, Pengnan Xiao, Yanyan Ma, Yongqiang Zheng, Hongen Liu, Jianping Qian*  
+> Wenjie Li, Wenhuan Liu, Huibin Li, Qian Chen, Jiali Li, Pengnan Xiao, Yanyan Ma, Yongqiang Zheng, Hongen Liu, Jianping Qian  
 
 
 ## Repository contents
@@ -29,13 +29,13 @@ The script reads `../ESM_2.xlsx` and `core_study_provenance_88.csv` using relati
 - `fig3_summary_reproduced.csv` — study-level reference, validation, and management counts (`Fig. 3`);
 - `table1_stratified_synthesis.csv` — stratified synthesis by primary platform (`Panel A`) and primary focus (`Panel B`) (`Table 1`);
 - `task_level_and_paired_validation.csv` — task-level validation (`n = 102`; `77` applicable) and within-study dual-task comparisons (`14` dual-task studies; `10` with two applicable tasks);
-- `sensitivity_88_vs_69_include.csv` — post-hoc descriptive sensitivity comparison (`All 88` vs. `69 Include`-tagged studies, `Table S1`);
+- `sensitivity_88_vs_69_include.csv` — sensitivity analysis by initial relevance tag (`All 88` vs. `69 Include`-tagged studies, `Table S1`);
 - `management_11_intersection.csv` — intersection of the `11` treatment/equipment comparisons with biological/production responses (`9/11`, `4` harvest outcomes dynamically read from `Summary statistics` and cross-checked against `Management evidence`) and incremental-benefit attribution (`0` Confirmed, `3` Unclear, `8` Not explicitly reported).
 
 Additional provenance and audit tables included in [`reproducibility/`](reproducibility/):
-- `core_study_provenance_88.csv` — retrospective 1-to-1 normalized-DOI mapping of the 88 core studies to the historical 1,268-record focused-reading pool;
-- `boundary_case_review.csv` — targeted boundary-case check covering 17 unique records inside the 1,268-record pool (13 other high-priority records + 4 supporting empirical citations), including full-text verification (with PDF page locations) of 10 field studies selected for this check (0 cross-orchard holdouts, 0 cross-year holdouts, no comparison isolating the benefit of sensor guidance), plus one separate parameter-provenance note (`Pica et al., 2022`, outside both 7,044 and 1,268 pools);
-- `task_unit_notes.csv` — post-hoc operational rules for task-level records and validation applicability, plus notes for 10 audited boundary cases.
+- `core_study_provenance_88.csv` — DOI-based mapping of the 88 studies to reading priority and initial relevance tags.
+- `boundary_case_review.csv` — contextual records and parameter provenance, kept separate from the 88-study analysis.
+- `task_unit_notes.csv` — examples illustrating how tasks and applicable validation designs were defined.
 
 ## Workbook worksheets (`ESM_2.xlsx`)
 
