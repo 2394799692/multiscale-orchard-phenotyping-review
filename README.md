@@ -4,15 +4,17 @@ This repository accompanies the review manuscript:
 
 > **Multiscale phenotyping for precision orchard management: A review of trait measurement, model validation, and field outcomes**  
 > Wenjie Li, Wenhuan Liu, Huibin Li, Qian Chen, Jiali Li, Pengnan Xiao, Yanyan Ma, Yongqiang Zheng, Hongen Liu, Jianping Qian*  
-> Submitted to *International Journal of Applied Earth Observation and Geoinformation*
+
 
 ## Repository contents
 
 | Path | Description |
 | --- | --- |
+| [`ESM_1.pdf`](ESM_1.pdf) | Searchable supplementary material with Methods S1–S2, Figures S1–S3 and Tables S1–S5, including the search expressions, study selection, sensitivity checks and a comparison with five previous reviews. |
 | [`ESM_2.xlsx`](ESM_2.xlsx) | Evidence workbook covering **88 empirical orchard studies** and **102 task-level evidence records** across five worksheets (`README`, `Core studies`, `Task-level evidence`, `Management evidence`, and `Summary statistics`). |
-| [`ESM_1.pdf`](ESM_1.pdf) | Searchable Supplementary Material containing full database search strings (`Method S1`), evidence extraction and classification rules (`Method S2`), supplementary figures (`Figs. S1–S3`), and supplementary tables (`Tables S1–S4`). |
 | [`reproducibility/`](reproducibility/) | Self-contained reproducibility package (`reproduce_synthesis.py`, provenance/boundary-case/task-unit CSVs, five reproduced output CSVs, and detailed [`reproducibility/README.md`](reproducibility/README.md)). |
+
+Download the repository as a ZIP archive and extract it before running the analysis. Keep the workbook and the reproducibility folder together. The [reproduction guide](reproducibility/README.md) describes the inputs and limits of the analysis.
 
 ## Quick reproduction
 
@@ -23,16 +25,16 @@ cd reproducibility
 python reproduce_synthesis.py
 ```
 
-The script reads `../ESM_2.xlsx` and `core_study_provenance_88.csv` using relative paths only, verifies all internal consistency assertions, and reproduces:
+The script reads `../ESM_2.xlsx` and `core_study_provenance_88.csv` using relative paths only, verifies all internal consistency assertions, and reproduces the following outputs.
 - `fig3_summary_reproduced.csv` — study-level reference, validation, and management counts (`Fig. 3`);
-- `table2_stratified_synthesis.csv` — stratified synthesis by primary platform (`Panel A`) and primary focus (`Panel B`) (`Table 2`);
+- `table1_stratified_synthesis.csv` — stratified synthesis by primary platform (`Panel A`) and primary focus (`Panel B`) (`Table 1`);
 - `task_level_and_paired_validation.csv` — task-level validation (`n = 102`; `77` applicable) and within-study dual-task comparisons (`14` dual-task studies; `10` with two applicable tasks);
 - `sensitivity_88_vs_69_include.csv` — post-hoc descriptive sensitivity comparison (`All 88` vs. `69 Include`-tagged studies, `Table S1`);
 - `management_11_intersection.csv` — intersection of the `11` treatment/equipment comparisons with biological/production responses (`9/11`, `4` harvest outcomes dynamically read from `Summary statistics` and cross-checked against `Management evidence`) and incremental-benefit attribution (`0` Confirmed, `3` Unclear, `8` Not explicitly reported).
 
 Additional provenance and audit tables included in [`reproducibility/`](reproducibility/):
 - `core_study_provenance_88.csv` — retrospective 1-to-1 normalized-DOI mapping of the 88 core studies to the historical 1,268-record focused-reading pool;
-- `boundary_case_review.csv` — targeted boundary-case check covering 17 unique records inside the 1,268-record pool (13 unincluded high-priority records + 4 supporting empirical citations) plus one separate parameter-provenance note (`Pica et al., 2022`, outside both 7,044 and 1,268 pools);
+- `boundary_case_review.csv` — targeted boundary-case check covering 17 unique records inside the 1,268-record pool (13 other high-priority records + 4 supporting empirical citations), including full-text verification (with PDF page locations) of 10 field studies selected for this check (0 cross-orchard holdouts, 0 cross-year holdouts, no comparison isolating the benefit of sensor guidance), plus one separate parameter-provenance note (`Pica et al., 2022`, outside both 7,044 and 1,268 pools);
 - `task_unit_notes.csv` — post-hoc operational rules for task-level records and validation applicability, plus notes for 10 audited boundary cases.
 
 ## Workbook worksheets (`ESM_2.xlsx`)

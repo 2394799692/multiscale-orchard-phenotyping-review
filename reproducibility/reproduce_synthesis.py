@@ -1,4 +1,4 @@
-"""Reproduce Fig. 3, Table 2, dynamic crop counts, task-level/dual-task validation,
+"""Reproduce Fig. 3, Table 1, dynamic crop counts, task-level/dual-task validation,
 69-study Include-tag sensitivity check, and 11-comparison management intersection.
 
 Usage (from inside reproducibility/):
@@ -301,7 +301,7 @@ def main():
         fig3_rows,
     )
 
-    # 2. Table 2 stratified synthesis (Panels A and B)
+    # 2. Table 1 stratified synthesis (Panels A and B)
     t2_rows = []
     expected_A = {
         "Ground-based": (33, 8, 22, 6, 0, 5),
@@ -370,7 +370,7 @@ def main():
         })
 
     write_csv(
-        "table2_stratified_synthesis.csv",
+        "table1_stratified_synthesis.csv",
         ["Panel", "Category", "Studies_N", "Derived_ref_n", "Derived_ref_frac", "Val_applicable_n", "Confirmed_holdout_n", "Confirmed_holdout_frac", "Cross_orchard_n", "Cross_orchard_frac", "Treatment_equip_comp_n", "Treatment_equip_comp_frac"],
         t2_rows,
     )
