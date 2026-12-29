@@ -1,0 +1,36 @@
+Record_type,ID,Study_ID,Pair_group,Overall_status,Confirmed_holdouts,Target_or_note
+Task_level_summary,Unseen organ,n=102,6_holdout_categories,Confirmed=1; Unclear=6; NotExp=70; NA=25,1,Denominator of applicable tasks = 77
+Task_level_summary,Unseen tree,n=102,6_holdout_categories,Confirmed=10; Unclear=22; NotExp=45; NA=25,10,Denominator of applicable tasks = 77
+Task_level_summary,Spatial holdout,n=102,6_holdout_categories,Confirmed=5; Unclear=5; NotExp=67; NA=25,5,Denominator of applicable tasks = 77
+Task_level_summary,New year,n=102,6_holdout_categories,Confirmed=4; Unclear=7; NotExp=66; NA=25,4,Denominator of applicable tasks = 77
+Task_level_summary,New orchard,n=102,6_holdout_categories,Confirmed=3; Unclear=6; NotExp=68; NA=25,3,Denominator of applicable tasks = 77
+Task_level_summary,New sensor,n=102,6_holdout_categories,Confirmed=0; Unclear=0; NotExp=77; NA=25,0,Denominator of applicable tasks = 77
+Task_level_summary,Any_of_six_holdouts,n=102,overall,Confirmed=23; Unclear=30; NotExp=24; NA=25,23,Applicable tasks = 77 (25 Not applicable)
+Dual_task_pair,S009-01,S009,One_applicable_task,Not explicitly reported,None,"Caras (2024): Trunk diameter (cm), crown volume (m³), gaps"
+Dual_task_pair,S009-02,S009,One_applicable_task,Not applicable,None,Caras (2024): Almond yield (kg/plot)
+Dual_task_pair,S011-01,S011,Two_applicable_one_Confirmed,Confirmed,New orchard,Chakraborty (2023): Bloom pixel fraction (%)
+Dual_task_pair,S011-02,S011,Two_applicable_one_Confirmed,Not explicitly reported,None,Chakraborty (2023): Load (million nuts/acre) and yield (lb/acre)
+Dual_task_pair,S017-01,S017,Two_applicable_neither_Confirmed,Not explicitly reported,None,"Dzikiti (2010): Leaf and stem water potential (MPa), water content (g/cm²)"
+Dual_task_pair,S017-02,S017,Two_applicable_neither_Confirmed,Unclear,None,Dzikiti (2010): Stem water potential (MPa)
+Dual_task_pair,S018-01,S018,Two_applicable_both_Confirmed,Confirmed,Spatial holdout,Efrat (2025): Trunk variation (µm) and stem water potential (MPa)
+Dual_task_pair,S018-02,S018,Two_applicable_both_Confirmed,Confirmed,Spatial holdout,Efrat (2025): Dry almond kernel yield (kg/tree)
+Dual_task_pair,S024-01,S024,Two_applicable_both_Confirmed,Confirmed,Unseen tree,Gutiérrez (2019): Visible mangoes per tree
+Dual_task_pair,S024-02,S024,Two_applicable_both_Confirmed,Confirmed,Unseen tree,Gutiérrez (2019): Hyperspectral count per tree
+Dual_task_pair,S025-01,S025,One_applicable_task,Not applicable,None,Hadas (2019): Tree identification
+Dual_task_pair,S025-02,S025,One_applicable_task,Unclear,None,Hadas (2019): Crown area (m²) and height (m)
+Dual_task_pair,S034-01,S034,Two_applicable_neither_Confirmed,Unclear,None,Li (2026a): Semantic segmentation (IoU)
+Dual_task_pair,S034-02,S034,Two_applicable_neither_Confirmed,Unclear,None,Li (2026a): Tree height and crown width (m)
+Dual_task_pair,S055-01,S055,Two_applicable_one_Confirmed,Not explicitly reported,None,Santos (2024): Orange detections and tracks
+Dual_task_pair,S055-02,S055,Two_applicable_one_Confirmed,Confirmed,Unseen tree,Santos (2024): Fruit per tree from three flowering periods
+Dual_task_pair,S068-01,S068,Two_applicable_one_Confirmed,Unclear,None,Tsoulias (2022): Apple leaf area (image calibration in cm²)
+Dual_task_pair,S068-02,S068,Two_applicable_one_Confirmed,Confirmed,New year,Tsoulias (2022): Apple fruit quality classes
+Dual_task_pair,S076-01,S076,Two_applicable_neither_Confirmed,Unclear,None,Xu (2023): Group LAI (m²/m²)
+Dual_task_pair,S076-02,S076,Two_applicable_neither_Confirmed,Unclear,None,Xu (2023): Tree LAI (m²/m²)
+Dual_task_pair,S085-01,S085,One_applicable_task,Unclear,None,Zhao (2023): Fruit and tree detections
+Dual_task_pair,S085-02,S085,One_applicable_task,Not applicable,None,Zhao (2023): Fruit and tree dimensions (stem diameter in mm)
+Dual_task_pair,S086-01,S086,One_applicable_task,Not explicitly reported,None,Zheng (2026): Position and trajectory errors (m)
+Dual_task_pair,S086-02,S086,One_applicable_task,Not applicable,None,Zheng (2026): Tree height
+Dual_task_pair,S087-01,S087,Two_applicable_neither_Confirmed,Not explicitly reported,None,Zhu (2020): Fused vegetation index
+Dual_task_pair,S087-02,S087,Two_applicable_neither_Confirmed,Unclear,None,Zhu (2020): Planting year
+Dual_task_pair,S088-01,S088,Two_applicable_one_Confirmed,Unclear,None,"Li (2027): Plant LAI (m²/m²), temporal window"
+Dual_task_pair,S088-02,S088,Two_applicable_one_Confirmed,Confirmed,Unseen tree,"Li (2027): Plant LAI (m²/m²), model comparison"

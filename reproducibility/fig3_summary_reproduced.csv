@@ -1,0 +1,24 @@
+Group,Criterion,Confirmed,Denominator,Not_explicitly_reported,Unclear,Not_checked,Not_applicable,Study_IDs
+A_Reference,Direct measurement,38,88,,,,,"S003, S004, S009, S010, S012, S013, S014, S020, S021, S023, S024, S026, S034, S035, S038, S043, S045, S047, S050, S051, S052, S053, S055, S057, S061, S063, S065, S067, S068, S069, S074, S077, S078, S079, S080, S081, S082, S085"
+A_Reference,Instrument reading,27,88,,,,,"S002, S008, S014, S017, S018, S022, S023, S025, S027, S028, S031, S032, S044, S046, S050, S053, S054, S061, S072, S075, S076, S079, S080, S083, S086, S087, S088"
+A_Reference,Proxy,8,88,,,,,"S006, S024, S030, S041, S060, S071, S072, S075"
+A_Reference,Derived reference,31,88,,,,,"S005, S006, S007, S009, S010, S011, S014, S017, S018, S033, S038, S039, S041, S042, S047, S048, S050, S051, S054, S056, S060, S063, S064, S065, S066, S067, S068, S073, S080, S082, S084"
+A_Reference,Annotation,26,88,,,,,"S001, S007, S011, S015, S016, S019, S020, S021, S025, S029, S031, S034, S036, S037, S040, S046, S052, S055, S057, S058, S059, S070, S071, S074, S081, S085"
+A_Reference,Other sources or records,6,88,,,,,"S011, S030, S043, S049, S062, S087"
+A_Reference_detail,Partly unresolved reference,2,88,,,,,"S026, S086"
+B_Validation,Unseen organ,1,67,60,6,0,21,S072
+B_Validation,Unseen tree,9,67,40,18,0,21,"S013, S020, S021, S024, S035, S048, S055, S084, S088"
+B_Validation,Spatial holdout,4,67,59,4,0,21,"S001, S018, S037, S073"
+B_Validation,New year,4,67,57,6,0,21,"S033, S041, S062, S068"
+B_Validation,New orchard,3,67,59,5,0,21,"S011, S039, S058"
+B_Validation,New sensor,0,67,67,0,0,21,None confirmed
+B_Validation_detail,Any of the six holdout types,21,67,20,26,0,21,"S001, S011, S013, S018, S020, S021, S024, S033, S035, S037, S039, S041, S048, S055, S058, S062, S068, S072, S073, S084, S088"
+B_Validation_detail,Target recalibration,0,67,54,13,0,21,None confirmed
+C_Management,Estimation or recognition,86,88,,,,,"S001, S002, S003, S004, S005, S006, S007, S008, S009, S010, S011, S012, S013, S014, S015, S016, S017, S018, S019, S020, S021, S022, S023, S024, S025, S026, S027, S029, S030, S031, S032, S033, S034, S035, S036, S037, S038, S039, S040, S041, S042, S043, S044, S045, S046, S047, S048, S049, S050, S051, S052, S054, S055, S056, S057, S058, S059, S060, S061, S062, S063, S064, S065, S066, S067, S068, S069, S070, S071, S072, S073, S074, S075, S076, S077, S078, S079, S080, S081, S082, S083, S084, S085, S086, S087, S088"
+C_Management,Association with management or production,19,88,,,,,"S006, S008, S009, S011, S017, S018, S022, S023, S043, S047, S049, S050, S054, S060, S061, S065, S069, S070, S082"
+C_Management,Decision or prescription generated,0,88,,,,,None confirmed
+C_Management,Operations or field mapping,3,88,,,,,"S028, S034, S053"
+C_Management,Biological or production response,9,88,,,,,"S006, S008, S009, S017, S023, S050, S061, S065, S082"
+C_Management,Measured economic outcome,0,88,,,,,None confirmed
+C_Management_attribution,Treatment or equipment comparison,11,88,74,3,0,0,"S006, S008, S009, S017, S023, S047, S050, S053, S061, S065, S082"
+C_Management_attribution,Incremental benefit of sensor guidance,0,88,85,3,0,0,None confirmed
