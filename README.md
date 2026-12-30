@@ -3,14 +3,14 @@
 This repository accompanies the review manuscript:
 
 > **Multiscale phenotyping for precision orchard management: A review of trait measurement, model validation, and field outcomes**  
-> Wenjie Li, Wenhuan Liu, Huibin Li, Qian Chen, Jiali Li, Pengnan Xiao, Yanyan Ma, Yongqiang Zheng, Hongen Liu, Jianping Qian  
+> Wenjie Li, Wenhuan Liu, Huibin Li, Qian Chen, Jiali Li, Zimeng Peng, Pengnan Xiao, Yanyan Ma, Yongqiang Zheng, Hongen Liu, Jianping Qian  
 
 
 ## Repository contents
 
 | Path | Description |
 | --- | --- |
-| [`ESM_1.pdf`](ESM_1.pdf) | Searchable supplementary material with Methods S1–S2, Figures S1–S3 and Tables S1–S5, including the search expressions, study selection, sensitivity checks and a comparison with five previous reviews. |
+| [`ESM_1.pdf`](ESM_1.pdf) | Searchable supplementary material with Methods S1–S2, Figures S1–S3 and Tables S1–S4, including the search expressions, study selection, sensitivity checks and a comparison with five previous reviews. |
 | [`ESM_2.xlsx`](ESM_2.xlsx) | Evidence workbook covering **88 empirical orchard studies** and **102 task-level evidence records** across five worksheets (`README`, `Core studies`, `Task-level evidence`, `Management evidence`, and `Summary statistics`). |
 | [`reproducibility/`](reproducibility/) | Self-contained reproducibility package (`reproduce_synthesis.py`, provenance/boundary-case/task-unit CSVs, five reproduced output CSVs, and detailed [`reproducibility/README.md`](reproducibility/README.md)). |
 
