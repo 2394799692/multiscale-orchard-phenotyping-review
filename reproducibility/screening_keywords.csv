@@ -1,0 +1,52 @@
+term,relevance_group,relevance_weight,priority_weight,records_with_match
+apple,Orchard crops,1,1,937
+architecture,Structure,1,0,276
+biomass,Production,1,0,614
+canopy,Structure,1,1,1565
+chlorophyll,Nutrition,1,0,660
+citrus,Orchard crops,1,1,559
+corn,Other crops or activities,-2,0,151
+drone,UAV,1,1,243
+firmness,Quality,1,0,28
+food processing,Other crops or activities,-2,-2,8
+fruit,Priority only,0,1,1979
+fruit quality,Quality,1,0,147
+fruit tree,Orchard crops,1,0,633
+fruit trees,Orchard crops,1,0,451
+fruit yield,Production,1,0,112
+grape,Orchard crops,1,0,167
+hyperspectral,Spectral and imaging data,1,1,643
+kiwifruit,Orchard crops,1,0,67
+lai,Structure,1,1,589
+laser scanning,LiDAR,1,0,115
+leaf area index,Structure,1,0,268
+lidar,LiDAR,1,1,466
+maize,Other crops or activities,-2,-2,213
+maturity,Quality,1,0,146
+multispectral,Spectral and imaging data,1,1,542
+nitrogen,Nutrition,1,0,797
+nut orchard,Orchard crops,1,0,65
+nutrient,Nutrition,1,0,627
+orchard,Orchard crops,1,1,3179
+packaging,Other crops or activities,-2,-2,32
+path planning,Other crops or activities,-2,0,89
+pear,Orchard crops,1,1,571
+phenotype,Priority only,0,1,49
+point cloud,LiDAR,1,0,439
+post-harvest,Other crops or activities,-2,0,39
+postharvest,Other crops or activities,-2,-2,37
+remote sensing,Remote sensing,1,1,1332
+rgb,Spectral and imaging data,1,0,472
+rice,Other crops or activities,-2,-2,295
+robot control,Other crops or activities,-2,-2,1
+satellite,Remote sensing,1,0,624
+storage,Other crops or activities,-2,-2,170
+sugar,Quality,1,0,161
+thermal,Spectral and imaging data,1,0,1243
+tree structure,Structure,1,0,39
+uav,UAV,1,1,876
+unmanned aerial vehicle,UAV,1,0,610
+vineyard,Orchard crops,1,0,153
+weed,Other crops or activities,-2,0,142
+wheat,Other crops or activities,-2,-2,337
+yield,Production,1,1,1562

@@ -1,0 +1,7 @@
+stage,label,condition,records,core_studies
+Relevance,Exclude,Score <= 0 or at least two distinct negative terms,1059,2
+Relevance,Include,Score >= 5 with an orchard substring match and no negative terms,906,69
+Relevance,Uncertain,All remaining records,5079,17
+Reading priority,High,Score >= 8,18,5
+Reading priority,Medium,Score from 4 to 7 inclusive,1250,83
+Reading priority,Low,Score <= 3,5776,0

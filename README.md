@@ -12,7 +12,7 @@ This repository accompanies the review manuscript:
 | --- | --- |
 | [`ESM_1.pdf`](ESM_1.pdf) | Searchable supplementary material with Methods S1–S2, Figures S1–S3 and Tables S1–S4, including the search expressions, study selection, sensitivity checks and a comparison with five previous reviews. |
 | [`ESM_2.xlsx`](ESM_2.xlsx) | Evidence workbook covering **88 empirical orchard studies** and **102 task-level evidence records** across five worksheets (`README`, `Core studies`, `Task-level evidence`, `Management evidence`, and `Summary statistics`). |
-| [`reproducibility/`](reproducibility/) | Self-contained reproducibility package (`reproduce_synthesis.py`, provenance/boundary-case/task-unit CSVs, five reproduced output CSVs, and detailed [`reproducibility/README.md`](reproducibility/README.md)). |
+| [`reproducibility/`](reproducibility/) | Keyword scoring and study synthesis scripts, supporting tables, five synthesis outputs, and a detailed [`reproducibility/README.md`](reproducibility/README.md). |
 
 Download the repository as a ZIP archive and extract it before running the analysis. Keep the workbook and the reproducibility folder together. The [reproduction guide](reproducibility/README.md) describes the inputs and limits of the analysis.
 
@@ -49,5 +49,5 @@ Additional provenance and audit tables included in [`reproducibility/`](reproduc
 
 ## Notes on scope and copyright
 
-- Full-pool historical screening counts (`10,405` retrieved → `7,044` deduplicated candidates; automated initial keyword tags across all `7,044` records: `906 Include`, `5,079 Uncertain`, `1,059 Exclude`; reading priority across all `7,044`: `18 High`, `1,250 Medium`, `5,776 Low`, giving `1,268` focused-reading records) derive from the original screening logs and cannot be reconstructed from the 88-row files alone.
+- The two searches yielded 10,405 records and 7,044 deduplicated candidates. The [keyword lists](reproducibility/screening_keywords.csv), [scoring rules](reproducibility/screening_rules.csv) and [aggregate profiles](reproducibility/screening_score_profiles.csv) document the preliminary tags and reading priorities. Run `python reproduce_relevance_tags.py` from `reproducibility/` to reproduce the counts. The reconstructed rules matched the archived scores and classifications for all 7,044 records.
 - No proprietary database abstracts, citation exports, or copyrighted article PDFs are redistributed; original publications can be accessed via their DOIs.
